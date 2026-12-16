@@ -2,8 +2,8 @@
 class Switchbak < Formula
   desc "Carry AI coding agent sessions to Switchbak"
   homepage "https://switchbak.dev"
-  url "https://github.com/switchbackai/homebrew-tap/releases/download/v0.1.61/switchbak-0.1.61.zip"
-  sha256 "88d1c2cfc8210855f3e92fa023960c6437559d87e19baf99386875a155d88598"
+  url "https://github.com/switchbackai/homebrew-tap/releases/download/v0.1.62/switchbak-0.1.62.zip"
+  sha256 "92eaf1a0c72cc9a11d8c5c68e17a633a5d71327ebc82fac87073152780b7e873"
 
   depends_on arch: :arm64
   depends_on :macos
@@ -11,7 +11,8 @@ class Switchbak < Formula
   # No `service do`: `switchbak login` enrols and then writes the launch
   # agents, with the host and the endpoint that `brew services` does not know.
   def install
-    bin.install "bin/switchbak"
+    prefix.install "Switchbak.app"
+    bin.install_symlink prefix/"Switchbak.app/Contents/MacOS/switchbak"
     share.install "share/switchbak"
   end
 
