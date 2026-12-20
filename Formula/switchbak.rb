@@ -2,8 +2,8 @@
 class Switchbak < Formula
   desc "Carry AI coding agent sessions to Switchbak"
   homepage "https://switchbak.dev"
-  url "https://github.com/switchbackai/homebrew-tap/releases/download/v0.1.68/switchbak-0.1.68.zip"
-  sha256 "26230ce96a2bb2ea14ffce5698d3d103c0cd54df23e4da1419ca13dc7de6603c"
+  url "https://github.com/switchbackai/homebrew-tap/releases/download/v0.1.69/switchbak-0.1.69.zip"
+  sha256 "20e1f7534c30ff15c74eb7da0b371fb2d4b64bc30f1a81c28c3fdccf0779138f"
 
   depends_on arch: :arm64
   depends_on :macos
