@@ -1,0 +1,15 @@
+{
+  "name": "switchbak",
+  "description": "The Switchbak plugin for Claude Code",
+  "owner": {
+    "name": "Switchbak",
+    "url": "https://switchbak.dev"
+  },
+  "plugins": [
+    {
+      "name": "switchbak",
+      "source": "./switchbak",
+      "description": "The Switchbak MCP server (why, get_receipt) and a command that adds the Switchbak section to AGENTS.md or CLAUDE.md"
+    }
+  ]
+}

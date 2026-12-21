@@ -1,0 +1,17 @@
+{
+  "description": "At session start, add the Receipt line of the checkout when the Workspace turns it on",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "switchbak session-start claude",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

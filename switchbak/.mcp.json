@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "switchbak": {
+      "command": "switchbak",
+      "args": ["mcp"]
+    }
+  }
+}

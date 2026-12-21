@@ -1,0 +1,11 @@
+{
+  "name": "switchbak",
+  "displayName": "Switchbak",
+  "description": "The Switchbak MCP server (why, get_receipt) a command that adds the Switchbak section to AGENTS.md or CLAUDE.md, and a session-start hook that adds the Receipt line of a checkout when the workspace turns it on",
+  "author": {
+    "name": "Switchbak",
+    "url": "https://switchbak.dev"
+  },
+  "homepage": "https://docs.switchbak.dev/guides/agent-instructions/",
+  "keywords": ["switchbak", "receipts", "mcp"]
+}
