@@ -2,11 +2,11 @@
 class Switchbak < Formula
   desc "Carry AI coding agent sessions to Switchbak"
   homepage "https://switchbak.dev"
-  url "https://github.com/switchbackai/homebrew-tap/releases/download/v0.1.71/switchbak-0.1.71.zip"
-  sha256 "b323ea7c595d681b688ad3aa6139a903880c16f6a0a337ad1345962290e0ed1b"
+  url "https://github.com/switchbackai/homebrew-tap/releases/download/v0.1.72/switchbak-0.1.72.zip"
+  sha256 "d81179f721a35c1db48b4d5a2c44d122e76d9a7f94f94ebce3e076424bca5e58"
 
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :ventura
 
   # No `service do`: `switchbak login` enrols and then writes the launch
   # agents, with the host and the endpoint that `brew services` does not know.
